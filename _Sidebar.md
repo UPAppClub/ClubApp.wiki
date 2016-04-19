@@ -5,3 +5,4 @@
 * [Git Windows](https://git-scm.com/download/win)
 * [Git MAC OS](https://git-scm.com/download/mac)
 * [Git Linux](https://git-scm.com/download/linux)
+* [Bluestacks](http://www.bluestacks.com/download.html)
