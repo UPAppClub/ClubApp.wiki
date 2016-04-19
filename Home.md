@@ -1,7 +1,7 @@
 ## UP App Club
----
-# Club App Wiki
----
+--
+## Club App Wiki
+--
 
 Hi Everyone,
    We are creating this app using [Android Studio](http://developer.android.com/sdk/index.html) (scroll down for MAC) which works fairly nicely with Github. When you first open Android Studio click on the "Check out Version Control" button and select Github. Next enter the host as github.com and the login and password are your Github credentials. The VCS Repository URL is: https:/github.com/UPAppClub/ClubApp.git. 
