@@ -1,7 +1,7 @@
 ## Club App Wiki
 
 Hi Everyone,
-   We are creating this app using [Android Studio](http://developer.android.com/sdk/index.html) (scroll down for MAC) which works fairly nicely with Github. When you first open Android Studio click on the "Check out Version Control" button and select Github. Next enter the host as github.com and the login and password are your Github credentials. The VCS Repository URL is: https:/github.com/UPAppClub/ClubApp.git. 
+   We are creating this app using [Android Studio](http://developer.android.com/sdk/index.html) (scroll down for MAC) which works fairly nicely with Github. When you first open Android Studio click on the "Check out Version Control" button and select Github. Next enter the host as github.com and the login and password are your Github credentials. The VCS Repository URL is: _https:/github.com/UPAppClub/ClubApp.git_. 
 
    To be able to Commit changes you will need to go to the VCS tab and Enable Version Control Intergration (second option down). Select Git. NOTE: You will need to download [Git](https://git-scm.com/downloads). Once you make changes to files you can right-click on the project name and click on Git, the second to last in the menu, then Commit Directory. It will prompt you for a Commit Message. Please try and make Commit Messages clear and concise. After this right-click on  the project name and click on Git then click Repository, at the bottom of Git menu, then select Push (hotkeys are Ctrl+Shift+k). In the pop up select Push. 
 
