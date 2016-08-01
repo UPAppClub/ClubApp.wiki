@@ -8,4 +8,4 @@
 * [BlueStacks Android Emulator](http://www.bluestacks.com/download.html)
 
 #SDKs
-*[Stormpath](https://github.com/stormpath/stormpath-sdk-android)
+* [Stormpath](https://github.com/stormpath/stormpath-sdk-android)
