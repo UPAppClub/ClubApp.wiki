@@ -1,2 +1,0 @@
-## Stormpath- Login Manager
-We will be using Stormpath to manage our login information. Follow the [Stormpath](https://github.com/stormpath/stormpath-sdk-android) link to read about the functionality and to read the sdk.

@@ -1,0 +1,2 @@
+## Firebase- Login Manager
+We will be using firebase to manage our login information. Follow the [Firebase] (https://firebase.google.com) link to read about the api. Download the firebase Api at [Firebase.com](https://cdn.firebase.com/java/firebase-client-android-2.5.2.jar)
