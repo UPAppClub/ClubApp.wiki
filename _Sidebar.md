@@ -6,6 +6,7 @@
 * [Git MAC OS](https://git-scm.com/download/mac)
 * [Git Linux](https://git-scm.com/download/linux)
 * [BlueStacks Android Emulator](http://www.bluestacks.com/download.html)
+* [Firebase Java API 2.5.2](https://cdn.firebase.com/java/firebase-client-android-2.5.2.jar)
 
-#SDKs
-* [Stormpath](https://github.com/stormpath/stormpath-sdk-android)
+# SDKs
+* [Firebase](https://firebase.google.com)
